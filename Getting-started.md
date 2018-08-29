@@ -20,7 +20,8 @@ The request body must **be GZIP compressed**. The demo project contains an examp
 
 ## Responses
 Responses will only be compressed if the request contained the `Accept-Encoding: gzip` header.  
-  
+
+# Authentication  
 
 # API versions
 The latest version of the API is version 2. If you are creating a new implementation or updating an existing implementation, please use this version. 
