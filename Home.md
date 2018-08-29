@@ -6,7 +6,7 @@ This project is intended as a demo to assist developers who are integrating with
 
 **An API test key is required for this demo and can be obtained be contacting the GO Rentals - Agents Team**
 
-View the [LIVE DEMO](https://uat-xml-demo.gorentals.nz/)
+View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)**
 
 Go Rentals supports a subset of the messages specified in the OTA 2013B specification. 
 
@@ -23,10 +23,10 @@ Go Rentals supports a subset of the messages specified in the OTA 2013B specific
 * OTA_ErrorRS
 
 ## Endpoints for direct testing
-This demo POSTs requests to https://uat-xml.gorentals.nz. If you're using a tool such as Fiddler, you can POST directly to this API endpoint.
+This demo POSTs requests to **https://uat-xml.gorentals.nz**. If you're using a tool such as Fiddler, you can POST directly to this API endpoint.
  
 ## XML Schema files  
-All [XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD) required to create a client implementation for integration with GO Rentals OTA XML are available in this demo project
+All **[XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD)** required to create a client implementation for integration with GO Rentals OTA XML are available in this demo project
 
 ## API Version
 The latest version of the API is version 2. If you are creating a new implementation or updating an existing implementation, please use the latest version.
