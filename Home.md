@@ -7,6 +7,8 @@ This project is intended as a demo to assist developers who are integrating with
 **An API test key is required for this demo and can be obtained be contacting the GO Rentals - Agents Team**
 
 View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)**
+View the getting started guide for implementing your own client solution
+
 
 Go Rentals supports a subset of the messages specified in the OTA 2013B specification. 
 
@@ -46,3 +48,5 @@ API version is specified by using the ApiVersion attribute in the XML request bo
 | OTA_VehAvailRate      | No change     | Bookable insurance options returned in the `<PricedCoverages>` element |
 | OTA_VehRes            | Insurance booked by providing `<CoveragePref>` element | no change     |
 | OTA_VehCancel         | No change     | No change     |
+
+
