@@ -3,7 +3,7 @@ The OpenTravel Ping message is used to test basic connectivity by sending a requ
 
 Endpoint: **https://{apiurl}/OTA_Ping**
 
-**OTA_PingRQ**  
+### OTA_PingRQ  
 
     <?xml version="1.0" encoding="UTF-8" ?>
     <OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05"
@@ -18,7 +18,7 @@ Endpoint: **https://{apiurl}/OTA_Ping**
 |EchoData element|Yes|This value will be returned in the response.|
 
 
-**OTA_PingRS**  
+### OTA_PingRS  
 
     <?xml version="1.0"?>
     <OTA_PingRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
