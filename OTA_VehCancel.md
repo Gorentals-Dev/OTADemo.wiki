@@ -1,1 +1,51 @@
-placeholder
+##  Description 
+The OpenTravel Vehicle Cancel message pair is intended for cancelling an existing vehicle reservation. This message pair assumes a vehicle reservation exist. 
+
+Endpoint: **https://{apiurl}/OTA_VehCancel**
+
+**OTA_VehCancelRQ**  
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<OTA_VehCancelRQ
+					xmlns="http://www.opentravel.org/OTA/2003/05"
+					xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+					xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehResRQ.xsd"
+					>
+		<POS>
+			<Source>
+			<RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
+			</Source>
+		</POS>
+		<VehCancelRQCore>
+			<RentailId>GO RENTALS RESERVATION NUMBER</RentailId>
+		</VehCancelRQCore>
+	</OTA_VehCancelRQ>
+
+
+|Field|Required|Description|
+|:------|:---------|:------------|
+|RequestorID.ID with RequesterID.ID_Context="GORENTALS"	|Yes|	The unique GUID for each agent provided by GO Rentals.|
+|ClientReferenceNumber 	||	The unique reference number/chars string provided by the Agent for the requested.|
+|VehCancelRQCore.RentailId	|Yes|	The Reservation number need to cancel.|
+
+
+**OTA_VehCancelRS**  
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<OTA_VehCancelRS 
+			xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+			xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<Success />
+		<Warnings/>
+		<Errors/>
+	</OTA_VehCancelRS >
+
+|Field|Description|
+|:------|:------------|
+|Success element|Present if request was successfully processed.|
+|Errors element|May be present if the request contained validation errors.|
+|Warnings element|May be present if the request contained validation request.|
+
+
+
+
