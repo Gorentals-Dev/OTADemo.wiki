@@ -36,9 +36,9 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 			xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
 			xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 		<Success />
-		<Warnings/>
-		<Errors/>
-	</OTA_VehCancelRS >
+		<Warnings />
+		<Errors />
+	</OTA_VehCancelRS>
 
 |Field|Description|
 |:------|:------------|
