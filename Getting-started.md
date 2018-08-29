@@ -1,5 +1,5 @@
-# Sending a request
-## Endpoints for direct testing
+# Basics
+## Endpoint for direct testing
 This demo POSTs requests to **https://uat-xml.gorentals.nz**. If you're using a tool such as Fiddler, you can POST directly to this API endpoint.
  
 ## XML Schema files  
@@ -9,11 +9,9 @@ All **[XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OT
 **Header**  
 The following request headers must be specified when sending a POST to the server.
 
-`Content-Type: application/xml`
-
-`Content-Encoding: gzip`
-
-`Accept-Encoding: gzip`
+    Content-Type: application/xml
+    Content-Encoding: gzip
+    Accept-Encoding: gzip
 
 **Body**  
 The request body must **be GZIP compressed**. The demo project contains an example of this.
@@ -23,14 +21,27 @@ Responses will only be compressed if the request contained the `Accept-Encoding:
 
 # Authentication  
 
-# API versions
+To authenticate requests, every request must contain your "Requestor ID" in the POS element. 
+
+    <?xml version="1.0" encoding="UTF-8" ?>
+    <OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_PingRQ.xsd">
+      <EchoData>Test Ping</EchoData>
+    </OTA_PingRQ>
+  
+
+# API version
 The latest version of the API is version 2. If you are creating a new implementation or updating an existing implementation, please use this version. 
 
 The API version is specified by using the `ApiVersion` attribute in the XML request body. If the `ApiVersion` attribute is omitted or an unrecognised version is specified, the API will default to `ApiVersion="v1"`
 
 **Example**
 
-`<OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd" ApiVersion="v2">`
+    <OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05" 
+                        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+                        xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd" 
+                        ApiVersion="v2">
    
 
 ### Changes in version 2
