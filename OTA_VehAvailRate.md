@@ -154,7 +154,7 @@ The PricedEquips element contains several PricedEquip elements. Each PricedEquip
 |Calculation.Quantity|Charge quantity (used with UnitName e.g.  30 Days).|
 
 
-**PricedCoverages element**
+**PricedCoverages element - Version 1**
 
 The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
 
@@ -182,6 +182,47 @@ The PricedCoverages element contains several PricedCoverage elements. Each Price
 |Field|Description|
 |:------|:------------|
 |Coverage.CoverageType|Refer to OpenTravel Code List Vehicle Coverage Type (VCT).|
+|Charge.Description|Description of the insurance type.|
+|Charge.TaxInclusive|Always "True". Tax always included.|
+|Charge.IncludedInRate|Indicates if this charge is included in the TotalCharge.|
+|Deductible.CurrencyCode|Currency of the returned amount.|
+|Deductible.Amount|Insurance excess amount.|
+
+
+**PricedCoverages element - Version 2**
+
+The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
+
+**Note: Bookings always include insurance.**
+
+    <PricedCoverages>
+        <PricedCoverage>
+            <Coverage CoverageType="240" Code="LDW"/> <!--Basic-->
+            <Charge Amount="0" CurrencyCode="NZD" IncludedInRate="true" IncludedInEstTotalInd="true">
+                <Calculation UnitCharge="0" UnitName="Day" Quantity="8" />
+            </Charge>
+            <Deductible Amount="2500" CurrencyCode="NZD" />
+        </PricedCoverage>
+        <PricedCoverage>
+            <Coverage CoverageType="241" Code="LDW"/> <!--Assured-->
+            <Charge Amount="160" CurrencyCode="NZD" IncludedInRate="false" IncludedInEstTotalInd="false">
+                <Calculation UnitCharge="20" UnitName="Day" Quantity="8" />
+            </Charge>
+            <Deductible Amount="350" CurrencyCode="NZD" />
+        </PricedCoverage>
+        <PricedCoverage>
+            <Coverage CoverageType="242" Code="LDW"/> <!--Peace Of Mind-->
+            <Charge Amount="240" CurrencyCode="NZD" IncludedInRate="false" IncludedInEstTotalInd="false">
+                <Calculation UnitCharge="30" UnitName="Day" Quantity="8" />
+            </Charge>
+            <Deductible Amount="0" CurrencyCode="NZD" />
+        </PricedCoverage>
+    </PricedCoverages>
+
+
+|Field|Description|
+|:------|:------------|
+|Coverage.CoverageType| 240 = Basic; 241 = Assured; 242 = Peace Of Mind |
 |Charge.Description|Description of the insurance type.|
 |Charge.TaxInclusive|Always "True". Tax always included.|
 |Charge.IncludedInRate|Indicates if this charge is included in the TotalCharge.|
