@@ -3,7 +3,7 @@ The OpenTravel Vehicle Availability with Rates message pair is intended for a si
 
 Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 
-**OTA_VehAvailRateRQ**  
+### OTA_VehAvailRateRQ  
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05"
@@ -33,7 +33,7 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 |DriverType.Age||Age of the driver. Affects insurance Excess amount. If not provided, Age over 25 is assumed.|
 
 
-**OTA_VehAvailRateRS**  
+### OTA_VehAvailRateRS
 
 	<?xml version="1.0"?>
 	<OTA_VehAvailRateRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
@@ -62,7 +62,7 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 |VehAvails element|Contains available vehicles as individual VehAvail elements.|
 
 
-**VehAvail elements** 
+### VehAvail elements   
 
 Each VehAvail element represents an available vehicle class for the provided search criteria.
 
@@ -117,8 +117,7 @@ Each VehAvail element represents an available vehicle class for the provided sea
 |Fees element|Not used. All charges appear as VehicleCharge elements.|
 
 
-
-**PricedEquips element** 
+### PricedEquips element 
 
 The PricedEquips element contains several PricedEquip elements. Each PricedEquip element represents an optional accessory available with that vehicle class.
 
@@ -154,7 +153,7 @@ The PricedEquips element contains several PricedEquip elements. Each PricedEquip
 |Calculation.Quantity|Charge quantity (used with UnitName e.g.  30 Days).|
 
 
-**PricedCoverages element - Version 1**
+### PricedCoverages element - Version 1
 
 The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
 
@@ -189,7 +188,7 @@ The PricedCoverages element contains several PricedCoverage elements. Each Price
 |Deductible.Amount|Insurance excess amount.|
 
 
-**PricedCoverages element - Version 2**
+### PricedCoverages element - Version 2
 
 The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
 
