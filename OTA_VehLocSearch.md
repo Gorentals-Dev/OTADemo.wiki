@@ -3,7 +3,7 @@ The OpenTravel Vehicle Location Search message pair provides for a search of ven
 
 Endpoint: **https://{apiurl}/OTA_VehLocSearch**
 
-**OTA_VehLocSearchRQ**  
+### OTA_VehLocSearchRQ  
 
     <?xml version="1.0" encoding="UTF-8" ?>
     <OTA_VehLocSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -29,7 +29,7 @@ Endpoint: **https://{apiurl}/OTA_VehLocSearch**
 |CountryName.Code|No|The country code you are searching for.|
 
 
-**OTA_VehLocSearchRS**  
+### OTA_VehLocSearchRS  
 
 	<?xml version="1.0"?>
 	<OTA_VehLocSearchRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
