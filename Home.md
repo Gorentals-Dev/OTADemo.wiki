@@ -40,9 +40,9 @@ API version is specified by using the ApiVersion attribute in the XML request bo
 
 ### Differences between version 1 and 2
 |                       | Request       | Response      |
-| --------------------- |:-------------:| -------------:|
+| --------------------- | ------------- | ---------------------------------------------------------------------- |
 | OTA_Ping              | no change     | no change     |
 | OTA_VehLocSearch      | no change     | no change     |
 | OTA_VehAvailRate      | no change     | Bookable insurance options returned in the `<PricedCoverages>` element |
-| OTA_VehRes            | insurance booked by providing `<CoveragePref>` element | no change     |
+| OTA_VehRes            | Insurance booked by providing `<CoveragePref>` element | no change     |
 | OTA_VehCancel         | no change     | no change     |
