@@ -1,5 +1,5 @@
 # GO Rentals XML integration demo 
-[![Build status](https://grdev.visualstudio.com/GO%20Rentals/_apis/build/status/UAT-XML-Demo)](https://grdev.visualstudio.com/GO%20Rentals/_build/latest?definitionId=16)
+
 ## Overview
 
 This project is intended as a demo to assist developers who are integrating with the GO Rentals OTA XML interface. It does NOT contain any Production data and is only for testing purposes. 
