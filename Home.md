@@ -23,7 +23,7 @@ Go Rentals supports a subset of the messages specified in the OTA 2013B specific
 * OTA_ErrorRS
 
 ## Endpoints for direct testing
-This demo POSTs requests to https://uat-xml.gorentals.co.nz. If you're using a tool such as Fiddler, you can POST directly to this endpoint.
+This demo POSTs requests to https://uat-xml.gorentals.nz. If you're using a tool such as Fiddler, you can POST directly to this endpoint.
  
 ## XML Schema files  
 All [XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD) required to create a client interface for integration with GO Rentals OTA XML are available in this demo project
