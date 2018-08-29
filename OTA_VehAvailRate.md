@@ -7,8 +7,8 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05"
-						xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-						xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd">
+			    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+			    xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd">
 	<POS>
 		<Source>
 		<RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
@@ -37,8 +37,7 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 
 	<?xml version="1.0"?>
 	<OTA_VehAvailRateRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-						xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
-						TimeStamp="2014-07-17T14:25:46.0077493+07:00">
+			    xmlns:xsd="http://www.w3.org/2001/XMLSchema" TimeStamp="2014-07-17T14:25:46.0077493+07:00">
 	<Success />
 	<VehAvailRSCore>
 		<VehRentalCore PickUpDateTime="2014-10-01T07:00:00" ReturnDateTime="2014-10-30T19:00:00" OneWayIndicator="true">
