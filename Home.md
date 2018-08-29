@@ -23,8 +23,26 @@ Go Rentals supports a subset of the messages specified in the OTA 2013B specific
 * OTA_ErrorRS
 
 ## Endpoints for direct testing
-This demo POSTs requests to https://uat-xml.gorentals.nz. If you're using a tool such as Fiddler, you can POST directly to this endpoint.
+This demo POSTs requests to https://uat-xml.gorentals.nz. If you're using a tool such as Fiddler, you can POST directly to this API endpoint.
  
 ## XML Schema files  
-All [XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD) required to create a client interface for integration with GO Rentals OTA XML are available in this demo project
+All [XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD) required to create a client implementation for integration with GO Rentals OTA XML are available in this demo project
 
+## API Version
+The latest version of the API is version 2. If you are creating a new implementation or updating an existing implementation, please use the latest version.
+
+API version is specified by using the ApiVersion attribute in the XML request body. 
+
+**Example**
+
+`<OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd" ApiVersion="v2">`
+   
+
+### Differences between version 1 and 2
+|                       | Request       | Response      |
+| --------------------- |:-------------:| -------------:|
+| OTA_Ping              | no change     | no change     |
+| OTA_VehLocSearch      | no change     | no change     |
+| OTA_VehAvailRate      |               | no change     |
+| OTA_VehRes            |               | no change     |
+| OTA_VehCancel         |               | no change     |
