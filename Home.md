@@ -4,10 +4,10 @@
 
 This project is intended as a demo to assist developers who are integrating with the GO Rentals OTA XML interface. It does NOT contain any Production data and is only for testing purposes. 
 
-**An API key (Requestor ID) is required for this demo and can be obtained by contacting the GO Rentals Team**
+**An API key (Requestor ID) is required for this demo and can be obtained by contacting the GO Rentals team**
 
 View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)**
-View the getting started guide for implementing your own client solution
+View the **[Getting started](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started)** guide for implementing your own client solution
 
 
 Go Rentals supports a subset of the messages specified in the OTA 2013B specification. 
