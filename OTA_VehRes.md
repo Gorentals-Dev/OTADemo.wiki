@@ -3,7 +3,7 @@ The OpenTravel Vehicle Reservation message pair is intended for creation a vehic
 
 Endpoint: **https://{apiurl}/OTA_VehRes**
 
-**OTA_VehResRQ**  
+### OTA_VehResRQ  
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehResRQ
@@ -53,8 +53,8 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 
 |Field|Required|Description|
 |:------|:---------|:------------|
-|RequestorID.ID with RequesterID.ID_Context="GORENTALS	|Yes|	The unique GUID for each agent provided by GO Rentals.|
-|ClientReferenceNumber	||	The unique reference number/chars string provided by the Agent for the requested Reservation. Eg, OrderID etc.|
+|RequestorID.ID with RequesterID.ID_Context="GORENTALS"	|Yes|	The unique GUID for each agent provided by GO Rentals.|
+|RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"	||	The unique reference number/chars string provided by the Agent for the requested Reservation. Eg, OrderID etc.|
 |PickUpLocation.ExtendedLocationCode	|Yes|	The unique Pick Up location code as returned by the ‘OTA_VehLocSearchRS’ message.|
 |ReturnLocation.ExtendedLocationCode	|Yes|	The unique Return location code as returned by the ‘OTA_VehLocSearchRS’ message.|
 |VehRentalCore.PickUpDateTime	|Yes|	Vehicle Pick Up Date & Time.|
@@ -76,8 +76,20 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 |ArrivalDetails.Number	||	Flight Number|
 |ArrivalDetails. OperatingCompany	||	Airline Code|
 
+### Booking insurance (Version 2 only)
+	<VehResRQ>
+		<VehAvailRQInfo>
+			<CoveragePrefs>
+				<CoveragePref CoverageType="242" />
+			</CoveragePrefs>
+		</VehAvailRQInfo>
+	</VehResRQ>
 
-**OTA_VehResRS**  
+|Field|Required|Description|
+|:------|:---------|:------------|
+|CoveragePref.CoverageType	|No| 240 = Basic; 241 = Assured; 242 = Peace of mind|
+
+### OTA_VehResRS  
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehResRS 
