@@ -23,12 +23,11 @@ Responses will only be compressed if the request contained the `Accept-Encoding:
 
 To authenticate requests, every request must contain your "Requestor ID" in the POS element. 
 
-    <?xml version="1.0" encoding="UTF-8" ?>
-    <OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05"
-                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_PingRQ.xsd">
-      <EchoData>Test Ping</EchoData>
-    </OTA_PingRQ>
+    <POS>
+    <Source ISOCurrency="NZD">
+        <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
+    </Source>
+    </POS>
   
 
 # API version
