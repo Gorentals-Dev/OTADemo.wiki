@@ -2,6 +2,7 @@
 [Getting started](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started)  
 [OTA_Ping](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Ping)  
 [OTA_Error](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Error)  
+[OTA Codes](https://github.com/gorentalsxml/OTADemo/wiki/Code-tables)
 [OTA_VehLocSearch](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehLocSearch)  
 [OTA_VehAvailRate](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehAvailRate)  
 [OTA_VehRes](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehRes)  
