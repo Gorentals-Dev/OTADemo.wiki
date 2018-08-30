@@ -24,9 +24,9 @@ Responses will only be compressed if the request contained the `Accept-Encoding:
 To authenticate requests, every request must contain your "Requestor ID" in the POS element. 
 
     <POS>
-    <Source ISOCurrency="NZD">
-        <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
-    </Source>
+       <Source ISOCurrency="NZD">
+           <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
+       </Source>
     </POS>
   
 
