@@ -10,7 +10,7 @@ View the **[GETTING STARTED](https://github.com/gorentalsxml/OTADemo/wiki/Gettin
 
 View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)**  
 
-Go Rentals supports a subset of the messages specified in the OTA 2013B specification. 
+GO Rentals supports a subset of the messages specified in the OTA 2013B specification. 
 
 * OTA_PingRQ
 * OTA_PingRS
