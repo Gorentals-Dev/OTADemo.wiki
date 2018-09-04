@@ -3,7 +3,7 @@ The OpenTravel Vehicle Cancel message pair is intended for cancelling an existin
 
 Endpoint: **https://{apiurl}/OTA_VehCancel**
 
-**OTA_VehCancelRQ**  
+### OTA_VehCancelRQ - Version 1 
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehCancelRQ
@@ -28,8 +28,15 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 |RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"||	The unique reference number/chars string provided by the Agent for the requested.|
 |VehCancelRQCore.RentailId	|Yes|	The Reservation number need to cancel.|
 
+### OTA_VehCancelRQ - Version 2
 
-**OTA_VehCancelRS**  
+|Field|Required|Description|
+|:------|:---------|:------------|
+|RequestorID.ID with RequesterID.ID_Context="GORENTALS"	|Yes|	The unique GUID for each agent provided by GO Rentals.|
+|RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"||	The unique reference number/chars string provided by the Agent for the requested.|
+|VehCancelRQCore.UniqueID	|Yes|	The Reservation number need to cancel.|
+
+### OTA_VehCancelRS  
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehCancelRS 
