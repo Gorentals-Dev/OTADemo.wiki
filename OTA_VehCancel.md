@@ -30,11 +30,24 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 
 ### OTA_VehCancelRQ - Version 2
 
+    <?xml version="1.0" encoding="UTF-8"?>
+    <OTA_VehCancelRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehCancelRQ.xsd" ApiVersion="v2">
+    <POS>
+        <Source>
+        <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
+        </Source>
+    </POS>
+    <VehCancelRQCore>
+        <UniqueID ID = "GO RENTALS RESERVATION NUMBER" Type = "8"/>
+    </VehCancelRQCore>
+    </OTA_VehCancelRQ>
+
 |Field|Required|Description|
 |:------|:---------|:------------|
 |RequestorID.ID with RequesterID.ID_Context="GORENTALS"	|Yes|	The unique GUID for each agent provided by GO Rentals.|
 |RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"||	The unique reference number/chars string provided by the Agent for the requested.|
-|VehCancelRQCore.UniqueID	|Yes|	The Reservation number need to cancel.|
+|VehCancelRQCore.UniqueID.ID	|Yes|	The Reservation number need to cancel.|
+|VehCancelRQCore.UniqueID.Type	|Yes|	Always Type="8".|
 
 ### OTA_VehCancelRS  
 
