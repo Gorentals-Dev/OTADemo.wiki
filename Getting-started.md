@@ -50,6 +50,6 @@ The API version is specified by using the `ApiVersion` attribute in the XML requ
 | OTA_VehLocSearch      | No change     | No change     |
 | OTA_VehAvailRate      | No change     | Bookable insurance options returned in the `<PricedCoverages>` element |
 | OTA_VehRes            | Insurance booked by providing `<CoveragePref>` element | no change     |
-| OTA_VehCancel         | Reservation ID is specified in the UniqueID element  | No change     |
+| OTA_VehCancel         | Reservation ID is specified using the `UniqueID` element  | No change     |
 
 
