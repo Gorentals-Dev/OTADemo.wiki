@@ -40,7 +40,7 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
         </Source>
     </POS>
     <VehCancelRQCore>
-        <UniqueID ID = "GO RENTALS RESERVATION NUMBER" Type = "8"/>
+        <UniqueID ID="GO RENTALS RESERVATION NUMBER" Type="8"/>
     </VehCancelRQCore>
     </OTA_VehCancelRQ>
 
