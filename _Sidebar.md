@@ -1,6 +1,6 @@
 * [Home](https://github.com/gorentalsxml/OTADemo/wiki)  
 * [Getting started](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started)  
-* [Version changes](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started#changes-in-version-2)
+o [Version changes](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started#changes-in-version-2)
 * [Code tables](https://github.com/gorentalsxml/OTADemo/wiki/Code-tables)  
 * [OTA_Ping](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Ping)  
 * [OTA_Error](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Error)  
