@@ -27,7 +27,7 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 |RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"||	The unique reference number/chars string provided by the Agent for the requested.|
 |VehCancelRQCore.RentalId |Yes|	The Reservation number need to cancel.|
 
-**Note:** Previous versions of the API contained RentailId. Both RentalId and RentailId are accepted.
+**Note:** Previous versions of the API contained VehCancelRQCore.RentailId. Both RentalId and RentailId are accepted.
 
 ### OTA_VehCancelRQ - Version 2
 
