@@ -16,7 +16,7 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 	    </Source>
 	</POS>
 		<VehCancelRQCore>
-			<RentailId>GO RENTALS RESERVATION NUMBER</RentailId>
+			<RentalId>GO RENTALS RESERVATION NUMBER</RentalId>
 		</VehCancelRQCore>
 	</OTA_VehCancelRQ>
 
@@ -25,7 +25,9 @@ Endpoint: **https://{apiurl}/OTA_VehCancel**
 |:------|:---------|:------------|
 |RequestorID.ID with RequesterID.ID_Context="GORENTALS"	|Yes|	The unique GUID for each agent provided by GO Rentals.|
 |RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber"||	The unique reference number/chars string provided by the Agent for the requested.|
-|VehCancelRQCore.RentailId	|Yes|	The Reservation number need to cancel.|
+|VehCancelRQCore.RentalId |Yes|	The Reservation number need to cancel.|
+
+**Note:** Previous versions of the API contained RentailId. Both RentalId and RentailId are accepted.
 
 ### OTA_VehCancelRQ - Version 2
 
