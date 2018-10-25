@@ -141,6 +141,14 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 		</VehResRSCore>
 	</OTA_VehResRS>
 
+### Booking insurance (Version 2 only)
+          <VehicleCharges>
+            <VehicleCharge CurrencyCode="NZD" Amount="280" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="4">
+              <Calculation UnitCharge="20" UnitName="Day" Quantity="14" />
+            </VehicleCharge>
+          </VehicleCharges>
+
+
 |Field|Description|
 |:------|:------------|
 |PickUpLocation.ExtendedLocationCode|The unique Pick Up location code as returned by the "OTA_VehLocSearchRS" message.
