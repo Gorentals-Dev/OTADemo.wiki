@@ -141,15 +141,15 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 		</VehResRSCore>
 	</OTA_VehResRS>
 
+
+When booking insurance as part of the reservation, the VehicleCharges element will contain an additional VehicleCharge element with Purpose="4" (Coverage).
+
 ### Booking insurance (Version 2 only)
           <VehicleCharges>
             <VehicleCharge CurrencyCode="NZD" Amount="280" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="4">
               <Calculation UnitCharge="20" UnitName="Day" Quantity="14" />
             </VehicleCharge>
           </VehicleCharges>
-
-When booking insurance as part of the reservation, the VehicleCharges element will contain an additional VehicleCharge element with Purpose="4" (Coverage).
-
 
 
 |Field|Description|
