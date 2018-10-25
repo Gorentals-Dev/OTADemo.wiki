@@ -4,6 +4,7 @@
 |:---|:----------|
 |1|Vehicle rental|
 |2|One way fee|
+|4|Coverage|
 |64|Airport access fee|
 |82|After hours pick up / drop off fee|
 |83|All inclusive fee (not in use)| 
