@@ -151,6 +151,7 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 When booking insurance as part of the reservation, the VehicleCharges element will contain an additional VehicleCharge element with Purpose="4" (Coverage).
 
 
+
 |Field|Description|
 |:------|:------------|
 |PickUpLocation.ExtendedLocationCode|The unique Pick Up location code as returned by the "OTA_VehLocSearchRS" message.
