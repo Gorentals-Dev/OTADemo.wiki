@@ -148,6 +148,8 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
             </VehicleCharge>
           </VehicleCharges>
 
+When booking insurance as part of the reservation, the VehicleCharges element will contain an additional VehicleCharge element with Purpose="4" (Coverage).
+
 
 |Field|Description|
 |:------|:------------|
