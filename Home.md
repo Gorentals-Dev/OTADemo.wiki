@@ -8,7 +8,8 @@ View the **[GETTING STARTED](https://github.com/gorentalsxml/OTADemo/wiki/Gettin
 
 **NOTE: An API key (Requestor ID) is required for this demo and can be obtained by contacting the GO Rentals team.**
 
-View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)**  
+View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)** or the **[DEMO CODE](https://github.com/gorentalsxml/OTADemo)**
+
 
 GO Rentals supports a subset of the messages specified in the OTA 2013B specification. 
 
