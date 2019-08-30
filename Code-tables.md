@@ -1,3 +1,21 @@
+## Location codes (OTA_VehLocSearch)
+
+|ExtendedLocationCode|Name|
+|:-------------------|:---|
+|37|Auckland City Depot|
+|32|Auckland Domestic Airport|
+|31|Auckland International Airport|
+|7|Christchurch Depot|
+|8|Christchurch Domestic Airport|
+|13|Christchurch International Airport|
+|43|Dunedin Airport|
+|24|Queenstown Depot|
+|26|Queenstown Domestic Airport|
+|25|Queenstown International Airport|
+|9|Wellington Depot|
+|10|Wellington Domestic Airport|
+|14|Wellington International Airport|
+
 ## Vehicle Charge Purpose Type (VCP)  
 
 |Code|Description|
