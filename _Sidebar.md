@@ -1,6 +1,7 @@
 * [Home](https://github.com/gorentalsxml/OTADemo/wiki)  
 * [Getting started](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started)  
-o [Version changes](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started#changes-in-version-2)
+* [Version changes](https://github.com/gorentalsxml/OTADemo/wiki/Getting-started#changes-in-version-2)
+* [Request compression example](https://github.com/gorentalsxml/OTADemo/wiki/Request-Compression-Example)
 * [Code tables](https://github.com/gorentalsxml/OTADemo/wiki/Code-tables)  
 * [OTA_Ping](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Ping)  
 * [OTA_Error](https://github.com/gorentalsxml/OTADemo/wiki/OTA_Error)  
