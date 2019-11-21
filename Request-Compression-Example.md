@@ -10,10 +10,10 @@
 
 `</OTA_PingRQ>`
 
-### 2.  Compress the xml file:
+### 2.  Compress the xml file using any gzip compression tool e.g. tar, 7-zip:
 
 tar -cvzf ping.xml.gz ping.xml
 
 ### 3.  Send the compressed request to the API using CURL:
 
-curl -XPOST -H "Accept-Encoding: gzip" -H "Content-Encoding: gzip" --data-binary @ping.xml.gz https://uat-xml.gorentals.nz/OTA_Ping
+curl -XPOST -H "Content-Type: application/xml" -H "Accept-Encoding: gzip" -H "Content-Encoding: gzip" --data-binary @ping.xml.gz https://uat-xml.gorentals.nz/OTA_Ping
