@@ -9,12 +9,16 @@ All **[XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OT
 **Header**  
 The following request headers must be specified when sending a POST to the server.
 
-    Content-Type: application/xml
-    Content-Encoding: gzip
-    Accept-Encoding: gzip
+`Content-Type: application/xml`
+
+`Accept-Encoding: gzip`
+
+`Content-Encoding: gzip` **(optional)**
+
+
 
 **Body**  
-The request body must **be GZIP compressed**. The demo project contains an example of this.
+Request body compression is optional. If the `Content-Encoding: gzip` header is provided in the request, the request body must **be GZIP compressed**. The demo project contains an example of this.
 
 ## Responses
 Responses will only be compressed if the request contained the `Accept-Encoding: gzip` header.  
