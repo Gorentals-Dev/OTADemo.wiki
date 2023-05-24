@@ -9,9 +9,11 @@
 |8|Christchurch Domestic Airport|
 |13|Christchurch International Airport|
 |43|Dunedin Airport|
+|11|Nelson Airport|
 |24|Queenstown Depot|
 |26|Queenstown Domestic Airport|
 |25|Queenstown International Airport|
+|44|Waiheke Depot|
 |9|Wellington Depot|
 |10|Wellington Domestic Airport|
 |14|Wellington International Airport|
@@ -23,7 +25,7 @@
 |1|Vehicle rental|
 |2|One way fee|
 |4|Coverage|
-|64|Airport access fee|
+|64|Airport access fee / Premium location fee|
 |82|After hours pick up / drop off fee|
 |83|All inclusive fee (not in use)| 
 
