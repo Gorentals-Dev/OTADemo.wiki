@@ -2,13 +2,12 @@
 
 ### 1.  Create an XML file containing the following (body copied from https://uat-xml-demo.gorentals.nz/ ) :
 
-`<?xml version="1.0" encoding="utf-8" ?>`
-
-`<OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_PingRQ.xsd">`
-
-  `<EchoData>Test Ping</EchoData>`
-
-`</OTA_PingRQ>`
+```XML
+<?xml version="1.0" encoding="utf-8" ?>
+<OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_PingRQ.xsd">
+  <EchoData>Test Ping</EchoData>
+</OTA_PingRQ>
+```
 
 ### 2.  Compress the xml file using any gzip compression tool e.g. tar, 7-zip:
 
