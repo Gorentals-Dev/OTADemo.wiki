@@ -10,6 +10,7 @@ View the **[GETTING STARTED](https://github.com/gorentalsxml/OTADemo/wiki/Gettin
 
 View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)** or the **[DEMO CODE](https://github.com/gorentalsxml/OTADemo)**
 
+**[Download the sample Postman collection](https://github.com/Gorentals-Dev/OTADemo/blob/master/GO%20Rentals%20XML.postman_collection.json)**
 
 GO Rentals supports a subset of the messages specified in the OTA 2013B specification. 
 
