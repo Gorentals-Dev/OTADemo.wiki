@@ -135,31 +135,31 @@ Requests should be posted to: **[URL:PORT]/OTA_VehRes**
 
 ```
 
-| Field                                                               |          | Description                                                                                                                           |
-|---------------------------------------------------------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------|
-| RequestorID.ID with RequesterID.ID_Context="GORENTALS               | Required | The unique GUID for each agent provided by GO Rentals.                                                                                |
-| RequestorID.ID with RequesterID.ID_Context=" ClientReferenceNumber” | Optional | The unique reference number/chars string provided by the Agent for the requested Reservation. Eg, OrderID etc.                        |
-| PickUpLocation.ExtendedLocationCode                                 | Required | The unique Pick Up location code as returned by the ‘OTA_VehLocSearchRS’ message.                                                     |
-| ReturnLocation.ExtendedLocationCode                                 | Required | The unique Return location code as returned by the ‘OTA_VehLocSearchRS’ message.                                                      |
-| VehRentalCore.PickUpDateTime                                        | Required | Vehicle Pick Up Date & Time.                                                                                                          |
-| VehRentalCore.ReturnDateTime                                        | Required | Vehicle Return Date & Time.                                                                                                           |
-| PersonName.NamePrefix element                                       | Required | Title of the person making the booking                                                                                                |
-| PersonName.GivenName element                                        | Required | Given name of the person making the booking.                                                                                          |
-| PersonName.Surname element                                          | Required | Surname of the person making the booking.                                                                                             |
-| Telephone.PhoneTechType                                             |          | Refer to OpenTravel Code List Phone Technology Type (PTT).                                                                            |
-| Telephone.CountryAccessCode                                         |          | International country access code.                                                                                                    |
-| Telephone.AreaCityCode                                              |          | Code assigned for telephones in a specific region, city, or area.                                                                     |
-| Telephone.PhoneNumber                                               | Required | Telephone number of the person making the booking. This may also contain the country access code and area code.                       |
-| Email element                                                       | Required | Email address of the person making the booking.                                                                                       |
-| Email.EmailType                                                     |          | Refer to OpenTravel Code List Email Address Type (EAT).                                                                               |
-| CitizenCountryName.Code                                             |          | Country of the person making the booking. 2 Digit ISO 3166 code.                                                                      |
-| DriverType.Age                                                      | Required | Age of the driver to determine if the driver is over 25. If this not available, then a representative dummy value should be provided. |
-| VehPref.Code                                                        | Required | Requested vehicle SIPP code. This is returned by the ‘OTA_VehAvailRateRS’ message.                                                    |
-| Flight Information Element                                          | Optional | Arrival flight information                                                                                                            |
-| ArrivalDetails.TransportationCode                                   | Optional | Refer to OpenTravel Code List Transportation Code (TRP). – Set to “14”                                                                |
-| ArrivalDetails.Number                                               | Optional | Flight Number                                                                                                                         |
-| ArrivalDetails. OperatingCompany                                    | Optional | Airline Code                                                                                                                          |
-| RateQualifier.RatePeriod                                            | Optional | “Package” Use to add the All Inclusive package                                                                                        |
+| Field | | Description |
+|-|-|-|
+| RequestorID.ID with RequesterID.ID_Context="GORENTALS" | Required | The unique GUID for each agent provided by GO Rentals.|
+| RequestorID.ID with RequesterID.ID_Context="ClientReferenceNumber" | Optional | The unique reference number/chars string provided by the Agent for the requested Reservation. Eg, OrderID etc. |
+| PickUpLocation.ExtendedLocationCode  | Required | The unique Pick Up location code as returned by the 'OTA_VehLocSearchRS' message. |
+| ReturnLocation.ExtendedLocationCode  | Required | The unique Return location code as returned by the 'OTA_VehLocSearchRS' message. |
+| VehRentalCore.PickUpDateTime | Required | Vehicle Pick Up Date & Time.|
+| VehRentalCore.ReturnDateTime | Required | Vehicle Return Date & Time.|
+| PersonName.NamePrefix element | Required | Title of the person making the booking.|
+| PersonName.GivenName element | Required | Given name of the person making the booking.|
+| PersonName.Surname element | Required | Surname of the person making the booking.|
+| Telephone.PhoneTechType  |   | Refer to OpenTravel Code List Phone Technology Type (PTT).|
+| Telephone.CountryAccessCode  |   | International country access code.|
+| Telephone.AreaCityCode  |   | Code assigned for telephones in a specific region, city, or area. |
+| Telephone.PhoneNumber  | Required | Telephone number of the person making the booking. This may also contain the country access code and area code.|
+| Email element | Required | Email address of the person making the booking.|
+| Email.EmailType |  | Refer to OpenTravel Code List Email Address Type (EAT).|
+| CitizenCountryName.Code |  | Country of the person making the booking. 2 Digit ISO 3166 code.|
+| DriverType.Age | Required | Age of the driver to determine if the driver is over 25. If this not available, then a representative dummy value should be provided. |
+| VehPref.Code  | Required | Requested vehicle SIPP code. This is returned by the 'OTA_VehAvailRateRS' message.|
+| Flight Information Element  | Optional | Arrival flight information |
+| ArrivalDetails.TransportationCode | Optional | Refer to OpenTravel Code List Transportation Code (TRP). – Set to "14"|
+| ArrivalDetails.Number | Optional | Flight Number |
+| ArrivalDetails. OperatingCompany | Optional | Airline Code |
+| RateQualifier.RatePeriod | Optional | "Package" Use to add the All Inclusive package|
 
 
 
