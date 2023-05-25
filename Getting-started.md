@@ -1,7 +1,9 @@
 # Basics
 ## Endpoint for direct testing
-This demo POSTs requests to **https://uat-xml.gorentals.nz**. If you're using a tool such as Fiddler, you can POST directly to this API endpoint.
- 
+This demo POSTs requests to **https://uat-xml.gorentals.nz**. If you're using a tool such as Fiddler or Postman, you can POST directly to this API endpoint.
+
+[Download the sample Postman collection](https://github.com/Gorentals-Dev/OTADemo/blob/master/GO%20Rentals%20XML.postman_collection.json) 
+
 ## XML Schema files  
 All **[XSD files](https://github.com/gorentalsxml/OTADemo/tree/master/OTADemo/OTAXSD)** required to create a client implementation for integration with GO Rentals OTA XML are available in this demo project
 
