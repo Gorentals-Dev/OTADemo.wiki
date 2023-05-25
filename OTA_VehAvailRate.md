@@ -4,25 +4,25 @@ The OpenTravel Vehicle Availability with Rates message pair is intended for a si
 Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 
 ### OTA_VehAvailRateRQ  
-
+```XML
 	<?xml version="1.0" encoding="UTF-8"?>
 	<OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05"
 			    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 			    xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd">
-	<POS>
+	   <POS>
 		<Source>
-		<RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
+		   <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
 		</Source>
-	</POS>
-	<VehAvailRQCore>
+	   </POS>
+	   <VehAvailRQCore>
 		<VehRentalCore PickUpDateTime="2014-10-01T07:00:00" ReturnDateTime="2014-10-30T19:00:00">
-		<PickUpLocation ExtendedLocationCode="31" />
-		<ReturnLocation ExtendedLocationCode="13" />
+		   <PickUpLocation ExtendedLocationCode="31" />
+		   <ReturnLocation ExtendedLocationCode="13" />
 		</VehRentalCore>
-	<DriverType Age="26"/>
-	</VehAvailRQCore>
+	        <DriverType Age="26"/>
+	   </VehAvailRQCore>
 	</OTA_VehAvailRateRQ>
-
+```
 
 |Field|Required|Description|
 |:------|:---------|:------------|
@@ -34,27 +34,27 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 
 
 ### OTA_VehAvailRateRS
-
+```XML
 	<?xml version="1.0"?>
 	<OTA_VehAvailRateRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 			    xmlns:xsd="http://www.w3.org/2001/XMLSchema" TimeStamp="2014-07-17T14:25:46.0077493+07:00">
-	<Success />
-	<VehAvailRSCore>
+	   <Success />
+	   <VehAvailRSCore>
 		<VehRentalCore PickUpDateTime="2014-10-01T07:00:00" ReturnDateTime="2014-10-30T19:00:00" OneWayIndicator="true">
-		<PickUpLocation ExtendedLocationCode="31" />
-		<ReturnLocation ExtendedLocationCode="13" />
+		   <PickUpLocation ExtendedLocationCode="31" />
+		   <ReturnLocation ExtendedLocationCode="13" />
 		</VehRentalCore>
 		<VehVendorAvails>
-		<VehVendorAvail>
+		   <VehVendorAvail>
 			<VehAvails>
-			<VehAvail>
+			   <VehAvail>
 				See details below
-			</VehAvail>
+			   </VehAvail>
 			</VehAvails>
-		</VehVendorAvail>
+		   </VehVendorAvail>
 		</VehVendorAvails>
-	</VehAvailRSCore>
-
+	   </VehAvailRSCore>
+```
 |Field|Description|
 |:------|:------------|
 |Success element|Present if request was successfully processed.|
@@ -65,35 +65,35 @@ Endpoint: **https://{apiurl}/OTA_VehAvailRate**
 ### VehAvail elements   
 
 Each VehAvail element represents an available vehicle class for the provided search criteria.
-
+```XML
 	<VehAvail>
-	<VehAvailCore Status="Available">
+	   <VehAvailCore Status="Available">
 		<Vehicle>
-		<VehMakeModel Name="Toyota Yaris" Code="ECMR" />
-		<PictureURL>http://www.gorentals.co.nz/i/car-details/GROUP-1M-VEHICLE-PHOTO-XML.jpg</PictureURL>
+		   <VehMakeModel Name="Toyota Yaris" Code="ECMR" />
+		   <PictureURL>http://www.gorentals.co.nz/i/car-details/GROUP-1M-VEHICLE-PHOTO-XML.jpg</PictureURL>
 		</Vehicle>
 		<RentalRate>
-		<RateDistance Unlimited="true"/>
-		<VehicleCharges>
+		   <RateDistance Unlimited="true"/>
+		   <VehicleCharges>
 			<VehicleCharge CurrencyCode="NZD" Amount="1207.5" TaxInclusive="true" GuaranteedInd="true" IncludedInRate=”true” Purpose="1">
-			<Calculation UnitCharge="35" UnitName="Day" Quantity="30" />
+			   <Calculation UnitCharge="35" UnitName="Day" Quantity="30" />
 			</VehicleCharge>
 			<VehicleCharge CurrencyCode="NZD" Amount="200" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="2" />
-		</VehicleCharges>
+		   </VehicleCharges>
 		</RentalRate>
 		<TotalCharge RateTotalAmount="1407.5" EstimatedTotalAmount="1407.5" CurrencyCode="NZD" />
 		<PricedEquips>
 			See details below
 		</PricedEquips>
 		<Fees />
-	</VehAvailCore>
-	<VehAvailInfo>
+	   </VehAvailCore>
+	   <VehAvailInfo>
 		<PricedCoverages>
 			See details below
 		</PricedCoverages>
-	</VehAvailInfo>
+	   </VehAvailInfo>
 	</VehAvail>
-
+```
 
 |Field|Description|
 |:------|:------------|
@@ -120,7 +120,7 @@ Each VehAvail element represents an available vehicle class for the provided sea
 ### PricedEquips element 
 
 The PricedEquips element contains several PricedEquip elements. Each PricedEquip element represents an optional accessory available with that vehicle class.
-
+```XML
 	<PricedEquip Required="false">
 		<Equipment EquipType="13">
 			<Description>Navigational system</Description>
@@ -137,7 +137,7 @@ The PricedEquips element contains several PricedEquip elements. Each PricedEquip
 			<Calculation UnitCharge="35" UnitName="Unit" Quantity="1" MaxQuantity="1" />
 		</Charge>
 	</PricedEquip> 
-
+```
 
 |Field|Description|
 |:------|:------------|
@@ -158,7 +158,7 @@ The PricedEquips element contains several PricedEquip elements. Each PricedEquip
 The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
 
 **Note: Bookings always include insurance.**
-
+```XML
 	<PricedCoverages>
 		<PricedCoverage>
 			<Coverage CoverageType="7" />
@@ -176,7 +176,7 @@ The PricedCoverages element contains several PricedCoverage elements. Each Price
 			<Deductible CurrencyCode="NZD" Amount="3500" />
 		</PricedCoverage>
 	</PricedCoverages>   
-
+```
 
 |Field|Description|
 |:------|:------------|
@@ -193,7 +193,7 @@ The PricedCoverages element contains several PricedCoverage elements. Each Price
 The PricedCoverages element contains several PricedCoverage elements. Each PricedCoverage element represents an insurance option for that vehicle class. 
 
 **Note: Bookings always include insurance.**
-
+```XML
     <PricedCoverages>
         <PricedCoverage>
             <Coverage CoverageType="240" Code="LDW"/> <!--Basic-->
@@ -217,7 +217,7 @@ The PricedCoverages element contains several PricedCoverage elements. Each Price
             <Deductible Amount="0" CurrencyCode="NZD" />
         </PricedCoverage>
     </PricedCoverages>
-
+```
 
 |Field|Description|
 |:------|:------------|
