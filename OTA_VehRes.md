@@ -4,52 +4,52 @@ The OpenTravel Vehicle Reservation message pair is intended for creation a vehic
 Endpoint: **https://{apiurl}/OTA_VehRes**
 
 ### OTA_VehResRQ  
-
-	<?xml version="1.0" encoding="UTF-8"?>
-	<OTA_VehResRQ
-		xmlns="http://www.opentravel.org/OTA/2003/05"
-		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-		xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehResRQ.xsd">
-		<POS>
-			<Source>
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<OTA_VehResRQ
+	xmlns="http://www.opentravel.org/OTA/2003/05"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehResRQ.xsd">
+	<POS>
+		<Source>
 			<RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
 		</Source>
-			<Source>
+		<Source>
 			<RequestorID Type="16" ID="YOUR_AGENT_BOOKING_REF_NUMBER" ID_Context="ClientReferenceNumber" />
 		</Source>
-		</POS>
-		<VehResRQCore>
-			<VehRentalCore PickUpDateTime="2014-10-12T07:00:00" ReturnDateTime="2014-11-05T09:30:00">
-				<PickUpLocation ExtendedLocationCode="31" />
-				<ReturnLocation ExtendedLocationCode="13" />
-			</VehRentalCore>
-			<Customer>
-				<Primary>
-					<PersonName>
-					<NamePrefix>Mr</NamePrefix>
-					<GivenName>Joe</GivenName>
-					<Surname>Bloggs</Surname>
-					</PersonName>
-					<Telephone PhoneNumber="5257231"/>
-					<Email>joe.bloggs@gorentals.co.nz</Email>
-					<CitizenCountryName Code="NZ"/>
-				</Primary>
-			</Customer>
-			<DriverType Age="29"/>
-			<VehPref>
-				<VehMakeModel Code="ECMR"/>
-			</VehPref>
-			<SpecialEquipPrefs>
-				<SpecialEquipPref EquipType="10" Quantity="1"/>
-			</SpecialEquipPrefs>
-		</VehResRQCore>
-		<VehResRQInfo>
-			<ArrivalDetails TransportationCode="14" Number="118">
-				<OperatingCompany>NZ</OperatingCompany>
-			</ArrivalDetails> 
-		</VehResRQInfo>
-	</OTA_VehResRQ>
-
+	</POS>
+	<VehResRQCore>
+		<VehRentalCore PickUpDateTime="2014-10-12T07:00:00" ReturnDateTime="2014-11-05T09:30:00">
+			<PickUpLocation ExtendedLocationCode="31" />
+			<ReturnLocation ExtendedLocationCode="13" />
+		</VehRentalCore>
+		<Customer>
+			<Primary>
+				<PersonName>
+				<NamePrefix>Mr</NamePrefix>
+				<GivenName>Joe</GivenName>
+				<Surname>Bloggs</Surname>
+				</PersonName>
+				<Telephone PhoneNumber="5257231"/>
+				<Email>joe.bloggs@gorentals.co.nz</Email>
+				<CitizenCountryName Code="NZ"/>
+			</Primary>
+		</Customer>
+		<DriverType Age="29"/>
+		<VehPref>
+			<VehMakeModel Code="ECMR"/>
+		</VehPref>
+		<SpecialEquipPrefs>
+			<SpecialEquipPref EquipType="10" Quantity="1"/>
+		</SpecialEquipPrefs>
+	</VehResRQCore>
+	<VehResRQInfo>
+		<ArrivalDetails TransportationCode="14" Number="118">
+			<OperatingCompany>NZ</OperatingCompany>
+		</ArrivalDetails> 
+	</VehResRQInfo>
+</OTA_VehResRQ>
+```
 
 |Field|Required|Description|
 |:------|:---------|:------------|
@@ -77,80 +77,79 @@ Endpoint: **https://{apiurl}/OTA_VehRes**
 |ArrivalDetails. OperatingCompany	||	Airline Code|
 
 ### Booking insurance (Version 2 only)
-	<VehResRQ>
-		<VehAvailRQInfo>
-			<CoveragePrefs>
-				<CoveragePref CoverageType="242" />
-			</CoveragePrefs>
-		</VehAvailRQInfo>
-	</VehResRQ>
-
+```XML
+<VehResRQ>
+	<VehAvailRQInfo>
+		<CoveragePrefs>
+			<CoveragePref CoverageType="242" />
+		</CoveragePrefs>
+	</VehAvailRQInfo>
+</VehResRQ>
+```
 |Field|Required|Description|
 |:------|:---------|:------------|
 |CoveragePref.CoverageType	|No| 240 = Basic; 241 = Assured; 242 = Peace of mind|
 
 ### OTA_VehResRS  
-
-	<?xml version="1.0" encoding="UTF-8"?>
-	<OTA_VehResRS 
-	xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-		<Success />
-		<VehResRSCore>
-			<VehReservation>
-				<Customer>
-					<Primary>
-					<PersonName>
-						<Surname>Bloggs</Surname>
-						<GivenName>Joe</GivenName>
-					</PersonName>
-					</Primary>
-				</Customer>
-				<VehSegmentCore>
-					<ConfID Type="16" ID="298094" />
-					<VehRentalCore PickUpDateTime="2014-10-12T07:00:00" ReturnDateTime="2014-11-05T09:30:00">
-						<PickUpLocation LocationCode="AKL" CodeContext="IATA" ExtendedLocationCode="31" />
-						<ReturnLocation LocationCode="CHC" CodeContext="IATA" ExtendedLocationCode="13" />
-					</VehRentalCore>
-					<Vehicle TransmissionType="Manual" PassengerQuantity="5" BaggageQuantity="2">
-						<VehMakeModel Name="Toyota Yaris 1300 MANUAL" Code="ECMR" />
-					</Vehicle>
-					<RentalRate>
-						<RateDistance Unlimited="true" />
-						<VehicleCharges>
-							<VehicleCharge CurrencyCode="NZD" Amount="731.85" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="1">
-								<Calculation UnitCharge="29.75" UnitName="Day" Quantity="24.6" />
-							</VehicleCharge>
-							<VehicleCharge CurrencyCode="NZD" Amount="200" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="2" />
-						</VehicleCharges>
-					</RentalRate>
-					<PricedEquips>
-						<PricedEquip>
-							<Equipment EquipType="10">
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<OTA_VehResRS xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Success />
+	<VehResRSCore>
+		<VehReservation>
+			<Customer>
+				<Primary>
+				<PersonName>
+					<Surname>Bloggs</Surname>
+					<GivenName>Joe</GivenName>
+				</PersonName>
+				</Primary>
+			</Customer>
+			<VehSegmentCore>
+				<ConfID Type="16" ID="298094" />
+				<VehRentalCore PickUpDateTime="2014-10-12T07:00:00" ReturnDateTime="2014-11-05T09:30:00">
+					<PickUpLocation LocationCode="AKL" CodeContext="IATA" ExtendedLocationCode="31" />
+					<ReturnLocation LocationCode="CHC" CodeContext="IATA" ExtendedLocationCode="13" />
+				</VehRentalCore>
+				<Vehicle TransmissionType="Manual" PassengerQuantity="5" BaggageQuantity="2">
+					<VehMakeModel Name="Toyota Yaris 1300 MANUAL" Code="ECMR" />
+				</Vehicle>
+				<RentalRate>
+					<RateDistance Unlimited="true" />
+					<VehicleCharges>
+						<VehicleCharge CurrencyCode="NZD" Amount="731.85" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="1">
+							<Calculation UnitCharge="29.75" UnitName="Day" Quantity="24.6" />
+						</VehicleCharge>
+						<VehicleCharge CurrencyCode="NZD" Amount="200" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="2" />
+					</VehicleCharges>
+				</RentalRate>
+				<PricedEquips>
+					<PricedEquip>
+						<Equipment EquipType="10">
 							<Description>Snow chains</Description>
-							</Equipment>
-							<Charge CurrencyCode="NZD" Amount="35" TaxInclusive="true" IncludedInRate="true">
+						</Equipment>
+						<Charge CurrencyCode="NZD" Amount="35" TaxInclusive="true" IncludedInRate="true">
 							<Calculation UnitCharge="35" UnitName="Unit" Quantity="1" />
-							</Charge>
-						</PricedEquip>
-					</PricedEquips>
-					<Fees />
-					<TotalCharge RateTotalAmount="966.85" EstimatedTotalAmount="966.85" CurrencyCode="NZD" />
-				</VehSegmentCore>
-			</VehReservation>
-		</VehResRSCore>
-	</OTA_VehResRS>
-
+						</Charge>
+					</PricedEquip>
+				</PricedEquips>
+				<Fees />
+				<TotalCharge RateTotalAmount="966.85" EstimatedTotalAmount="966.85" CurrencyCode="NZD" />
+			</VehSegmentCore>
+		</VehReservation>
+	</VehResRSCore>
+</OTA_VehResRS>
+```
 
 ### Booking insurance (Version 2 only)
 When booking insurance as part of the reservation, the VehicleCharges element will contain an additional VehicleCharge element with Purpose="4" (Coverage).
-
-          <VehicleCharges>
-            <VehicleCharge CurrencyCode="NZD" Amount="280" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="4">
-              <Calculation UnitCharge="20" UnitName="Day" Quantity="14" />
-            </VehicleCharge>
-          </VehicleCharges>
-
+```XML
+<VehicleCharges>
+	<VehicleCharge CurrencyCode="NZD" Amount="280" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="4">
+		<Calculation UnitCharge="20" UnitName="Day" Quantity="14" />
+	</VehicleCharge>
+</VehicleCharges>
+```
 
 |Field|Description|
 |:------|:------------|
@@ -167,7 +166,5 @@ When booking insurance as part of the reservation, the VehicleCharges element wi
 |TotalCharge.RateTotalAmount|Confirmed Total rental charges.
 |TotalCharge.EstimatedTotalAmount|Confirmed Total rental charges.
 |TotalCharge.CurrencyCode|Currency of the returned amount.
-
-
 
 
