@@ -27,12 +27,13 @@ Responses will only be compressed if the request contained the `Accept-Encoding:
 
 To authenticate requests, every request must contain your "Requestor ID" in the POS element. 
 
+```XML
     <POS>
        <Source ISOCurrency="NZD">
            <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS" />
        </Source>
     </POS>
-  
+```  
 
 # API version
 The latest version of the API is version 2. If you are creating a new implementation or updating an existing implementation, please use this version. 
@@ -40,12 +41,12 @@ The latest version of the API is version 2. If you are creating a new implementa
 The API version is specified by using the `ApiVersion` attribute in the XML request body. If the `ApiVersion` attribute is omitted or an unrecognised version is specified, the API will default to `ApiVersion="v1"`
 
 **Example**
-
+```XML
     <OTA_VehAvailRateRQ xmlns="http://www.opentravel.org/OTA/2003/05" 
                         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
                         xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_VehAvailRateRQ.xsd" 
                         ApiVersion="v2">
-   
+```   
 
 ### Changes in version 2
 |                       | Request       | Response      |
