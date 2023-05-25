@@ -4,14 +4,14 @@ The OpenTravel Ping message is used to test basic connectivity by sending a requ
 Endpoint: **https://{apiurl}/OTA_Ping**
 
 ### OTA_PingRQ  
-
+```XML
     <?xml version="1.0" encoding="UTF-8" ?>
     <OTA_PingRQ xmlns="http://www.opentravel.org/OTA/2003/05"
                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                 xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_PingRQ.xsd">
       <EchoData>Test Ping</EchoData>
     </OTA_PingRQ>
-
+```
 
 |Field|Required|Description|
 |:------|:---------|:------------|
@@ -19,14 +19,14 @@ Endpoint: **https://{apiurl}/OTA_Ping**
 
 
 ### OTA_PingRS  
-
+```XML
     <?xml version="1.0"?>
     <OTA_PingRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
                 xmlns:xsd="http://www.w3.org/2001/XMLSchema">
       <Success />
       <EchoData>Test Ping</EchoData>
     </OTA_PingRS>  
-
+```
 |Field|Description|
 |:------|:------------|
 |Success element|Present if request was successful.|
