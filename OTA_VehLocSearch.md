@@ -4,7 +4,7 @@ The OpenTravel Vehicle Location Search message pair provides for a search of ven
 Endpoint: **https://{apiurl}/OTA_VehLocSearch**
 
 ### OTA_VehLocSearchRQ  
-
+```XML
     <?xml version="1.0" encoding="UTF-8" ?>
     <OTA_VehLocSearchRQ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                         xmlns="http://www.opentravel.org/OTA/2003/05"
@@ -21,7 +21,7 @@ Endpoint: **https://{apiurl}/OTA_VehLocSearch**
         </Address>
       </VehLocSearchCriterion>
     </OTA_VehLocSearchRQ>
-
+```
 
 |Field|Required|Description|
 |:------|:---------|:------------|
@@ -30,7 +30,7 @@ Endpoint: **https://{apiurl}/OTA_VehLocSearch**
 
 
 ### OTA_VehLocSearchRS  
-
+```XML
 	<?xml version="1.0"?>
 	<OTA_VehLocSearchRS xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
 						xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
@@ -61,7 +61,7 @@ Endpoint: **https://{apiurl}/OTA_VehLocSearch**
 		</VehMatchedLoc>
 	</VehMatchedLocs>
 	</OTA_VehLocSearchRS>
-
+```
 |Field|Description|
 |:------|:------------|
 |Success element|	Present if request was successfully processed.|
