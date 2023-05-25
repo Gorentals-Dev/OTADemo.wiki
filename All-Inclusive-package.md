@@ -1,6 +1,6 @@
-# All Inclusive package
-
 This will demonstrate how the All Inclusive package is included in the VehAvailRateRS and how to include it when posting the VehResRQ request.
+
+**Note: All inclusive is only available when using V1 of the API**
 
 ## VehAvail elements
 
