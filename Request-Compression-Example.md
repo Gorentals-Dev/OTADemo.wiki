@@ -11,9 +11,9 @@
 </OTA_PingRQ>
 ```
 
-### 2.  Compress the xml file using any gzip compression tool e.g. tar, 7-zip:
+### 2.  Compress the xml file using any gzip compression tool e.g. gzip, 7-zip:
 
-tar -cvzf ping.xml.gz ping.xml
+gzip -k -9 ping.xml
 
 ### 3.  Send the compressed request to the API using CURL:
 
