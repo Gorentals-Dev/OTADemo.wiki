@@ -8,7 +8,7 @@ View the **[GETTING STARTED](https://github.com/gorentalsxml/OTADemo/wiki/Gettin
 
 **NOTE: An API key (Requestor ID) is required for this demo and can be obtained by contacting the GO Rentals team.**
 
-View the **[LIVE DEMO](https://uat-xml-demo.gorentals.nz/)** or the **[DEMO CODE](https://github.com/gorentalsxml/OTADemo)**
+View the **[LIVE DEMO](https://uat-aggregator-xmldemo-as-a9g4hvdfbffzg8ea.australiaeast-01.azurewebsites.net/)** or the **[DEMO CODE](https://github.com/gorentalsxml/OTADemo)**
 
 **[Download the sample Postman collection](https://github.com/Gorentals-Dev/OTADemo/blob/master/GO%20Rentals%20XML.postman_collection.json)**
 
