@@ -26,6 +26,7 @@
 |64|Airport access fee / Premium location fee|
 |82|After hours pick up / drop off fee|
 |83|All inclusive fee (not in use)| 
+|86|Total Road Care fee|
 
 ## Equipment Type (EQP)  
 
