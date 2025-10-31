@@ -15,7 +15,7 @@ The first object will return the standard rate and the second the promotion rate
         <VehicleCharge CurrencyCode="NZD" Amount="35" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="82" />
         <VehicleCharge CurrencyCode="NZD" Amount="6" TaxInclusive="true" GuaranteedInd="true" IncludedInRate="true" Purpose="64" />
     </VehicleCharges>
-    <RateQualifier VendorRateID="RateCode" />
+    <RateQualifier VendorRateID="RateCode" /> <!-- 🔥 important line -->
 </RentalRate>
 ```
 ## Creating a reservation for a promotion
