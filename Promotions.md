@@ -44,7 +44,7 @@ When submitting a VehResRQ for a promotion Rate, the request must include the Ra
     <VehPref>
         <VehMakeModel Code="ECMR"/>
     </VehPref>
-    <RateQualifier VendorRateID="RateCode"/>
+    <RateQualifier VendorRateID="RateCode"/><!-- 🔥 important line -->
     <SpecialEquipPrefs>
         <SpecialEquipPref EquipType="10" Quantity="1"/>
     </SpecialEquipPrefs>
