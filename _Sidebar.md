@@ -8,6 +8,7 @@
 * [OTA_VehLocSearch](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehLocSearch)  
 * [OTA_VehAvailRate](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehAvailRate)  
 * [OTA_VehRes](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehRes)  
+* [OTA_VehRetRes](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehRetRes)  
 * [OTA_VehCancel](https://github.com/gorentalsxml/OTADemo/wiki/OTA_VehCancel) 
 * [All Inclusive package](https://github.com/gorentalsxml/OTADemo/wiki/All-inclusive-package) 
 * [Promotions](https://github.com/gorentalsxml/OTADemo/wiki/Promotions) 
