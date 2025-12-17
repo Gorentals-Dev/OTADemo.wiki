@@ -91,4 +91,4 @@ Endpoint: **https://{apiurl}/OTA_VehRetRes**
 |VehReservation.ReservationStatus| The current status of the booking. |
 
 All other parts of VehReservation should match the VehRes response at the time of booking.
-See [VehRes](/Gorentals-Dev/OTADemo/wiki/OTA_VehRes) for details
+See [VehRes](https://github.com/Gorentals-Dev/OTADemo/wiki/OTA_VehRes#ota_vehresrs) for details
