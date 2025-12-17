@@ -16,9 +16,6 @@ Endpoint: **https://{apiurl}/OTA_VehRetRes**
         <Source>
             <RequestorID Type="16" ID="YOUR_REQUESTOR_ID_PROVIDED_BY_GORENTALS" ID_Context="GORENTALS"/>
         </Source>
-        <Source>
-            <RequestorID Type="16" ID="YOUR_AGENT_BOOKING_REF_NUMBER" ID_Context="ClientReferenceNumber"/>
-        </Source>
     </POS>
     <VehRetResRQCore>
         <UniqueID ID="1807699" Type="16"/>
