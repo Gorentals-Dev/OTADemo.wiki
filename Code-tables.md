@@ -9,6 +9,7 @@
 |8|Christchurch Domestic Airport|
 |13|Christchurch International Airport|
 |43|Dunedin Airport|
+|53|Greymouth Railway Station|
 |51|Invercargill Airport|
 |11|Nelson Airport|
 |24|Queenstown Depot|
