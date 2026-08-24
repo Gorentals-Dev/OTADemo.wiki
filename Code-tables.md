@@ -17,9 +17,6 @@
 |25|Queenstown International Airport|
 |44|Waiheke - Matiatia|
 |48|Wellington Airport Terminal|
-|9|Wellington Depot|
-|10|Wellington Domestic Airport|
-|14|Wellington International Airport|
 
 ## Vehicle Charge Purpose Type (VCP)  
 
